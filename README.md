@@ -27,5 +27,3 @@ The dataset is small and old. A difference in expression does not show that a ge
 ## Run it
 Open `leukemia_gene_analysis.ipynb` on Kaggle, attach the dataset and select **Run All**.
 
----
-Built with AI assistance.
